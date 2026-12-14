@@ -5,9 +5,9 @@
 class AgentBalancer < Formula
   desc "Pick the Claude Code subscription account for your next launch"
   homepage "https://github.com/jakemismas/agent-balancer"
-  url "https://github.com/jakemismas/agent-balancer/releases/download/v1.3.0-rc1/agent-balancer-1.3.0-rc1-arm64.tar.gz"
-  version "1.3.0-rc1"
-  sha256 "512ad021c6c814d052907de0cc33148e0760f5ed244db1381b09c3acfbbd2e5b"
+  url "https://github.com/jakemismas/agent-balancer/releases/download/v1.3.0-rc2/agent-balancer-1.3.0-rc2-arm64.tar.gz"
+  version "1.3.0-rc2"
+  sha256 "99c7f10243b05a6fa78e7728305ce6259795c82297deda361275029f88c4b9ca"
   license "MIT"
 
   # The release is built for Apple silicon and macOS 14. The binary links only system libraries,
